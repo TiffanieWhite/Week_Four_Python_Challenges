@@ -1,0 +1,30 @@
+#Challenge: Prime Time
+#Problem
+##Write a function that checks whether a number is prime. A prime number is a number greater than 1 that has no divisors other than 1 and itself.
+##Your Task
+##Define a function called is_prime that takes one integer as input.
+##Return True if the number is prime and False otherwise.
+##Use a loop to check divisibility — don’t use any external libraries or built-in prime checkers.
+
+n =  input()
+
+def is_prime(n):
+    if n <= 1:
+        return False
+    for i in range(2 , n):
+        if n % i == 0:
+            return False
+    return True
+
+
+
+
+
+
+
+
+is_prime(2)     #Output: True 
+is_prime(11)  #Output: True  
+is_prime(15)  #Output: False  
+is_prime(1)  #Output:  False  
+is_prime(0) #Output:  False  

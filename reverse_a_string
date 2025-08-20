@@ -1,0 +1,7 @@
+s = "I will succeed!"
+rev = ''.join(reversed(s))
+print(rev)
+
+
+rev = s[::-1]
+print(rev)

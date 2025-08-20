@@ -1,0 +1,16 @@
+def caesar_cipher(text, shift):
+    for char in text:
+        if char.isalpha():
+            #shift by shift
+            #add to the new text
+            letter_position = ord(letter)
+            letter_position += shift
+            result_str +=char(letter_position)
+            
+        else:
+            coded_text += char
+    return coded_text
+
+
+
+s = 

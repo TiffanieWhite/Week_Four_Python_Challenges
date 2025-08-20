@@ -1,0 +1,10 @@
+
+user_input = input("Enter a string: ")
+string = user_input
+
+def is_palindrome(string):
+    reversed_string[::-1]
+    if string==reversed_string:
+            print("True")
+    else: 
+            print("False")
